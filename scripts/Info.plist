@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>Space Atlas</string>
+    <key>CFBundleExecutable</key><string>SpaceAtlas</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIdentifier</key><string>io.github.coolcoder54323.spaceatlas</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>Space Atlas</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.4</string>
+    <key>CFBundleVersion</key><string>6</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSDesktopFolderUsageDescription</key><string>Space Atlas scans folders you choose to show how disk space is being used.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Space Atlas scans folders you choose to show how disk space is being used.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Space Atlas scans folders you choose to show how disk space is being used.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Space Atlas scans mounted volumes you choose to show how disk space is being used.</string>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>
